@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component name="tutorial"
+           version="1.0.0"
+           type="application">
+
+    <!-- Screen definitions -->
+    <webroot location="screen"/>
+
+    <!-- Entity definitions -->
+    <entity-resource location="entity"/>
+
+    <!-- Service definitions -->
+    <service-resource location="service"/>
+
+    <!-- Data files (seed/demo data) -->
+    <data-resource location="data"/>
+
+    <!-- Scripts (Groovy/Java classes) -->
+    <script-resource location="script"/>
+
+</component>
